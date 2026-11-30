@@ -217,7 +217,7 @@ pathspec==0.9.0
 pathy==0.10.2
 patsy==0.5.3
 pickleshare==0.7.5
-Pillow==9.2.0
+Pillow==13.0.0
 pinecone-client==2.2.2
 platformdirs==2.5.2
 plotly==5.11.0
