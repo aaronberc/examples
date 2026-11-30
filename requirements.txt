@@ -174,7 +174,7 @@ marshmallow-enum==1.5.1
 matplotlib==3.6.2
 matplotlib-inline==0.1.6
 mccabe==0.7.0
-mistune==2.0.4
+mistune==3.3.4
 more-itertools==9.0.0
 mplfinance==0.12.9b5
 mstarpy==0.0.4
