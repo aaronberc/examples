@@ -38,7 +38,7 @@ cachetools==5.2.0
 catalogue==2.0.8
 catboost==1.1.1
 ccxt==2.8.69
-certifi==2022.9.24
+certifi==2026.10.18
 cffi==1.15.1
 charset-normalizer==2.1.1
 click==8.1.3
