@@ -392,7 +392,7 @@ weaviate-client==3.21.0
 webencodings==0.5.1
 websocket-client==1.4.2
 websockets==11.0.2
-Werkzeug==2.2.2
+Werkzeug==3.1.9
 wheel==0.38.4
 whitenoise==6.0.0
 widgetsnbextension==4.0.3
