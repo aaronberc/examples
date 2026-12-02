@@ -86,7 +86,7 @@ fastjsonschema==2.16.2
 feedparser==6.0.10
 ffmpeg-python==0.2.0
 ffn==0.3.6
-filelock==3.9.0
+filelock==4.2.1
 financedatabase==2.1.0
 finnhub-python==2.4.15
 finviz==1.4.4
