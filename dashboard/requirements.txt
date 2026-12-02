@@ -197,7 +197,7 @@ numba==0.56.4
 numexpr==2.8.4
 numpy==1.23.4
 oandapyV20==0.6.3
-oauthlib==3.2.2
+oauthlib==4.0.1
 onetimepass==1.0.1
 openai==0.27.8
 openai-whisper==20230124
