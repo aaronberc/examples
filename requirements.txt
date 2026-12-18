@@ -151,7 +151,7 @@ jsonschema==3.2.0
 jupyter-server==1.23.3
 jupyter_client==7.4.1
 jupyter_core==5.1.0
-jupyterlab==3.5.1
+jupyterlab==4.5.11
 jupyterlab-pygments==0.2.2
 jupyterlab-widgets==3.0.3
 jupyterlab_server==2.16.3
