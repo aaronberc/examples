@@ -336,7 +336,7 @@ stack-data==0.6.2
 statsforecast==1.4.0
 statsmodels==0.13.5
 stocksera==0.1.21
-streamlit==1.21.0
+streamlit==1.54.0
 streamlit-aggrid==0.3.4.post3
 svglib==1.5.1
 TA-Lib @ file:///D:/bld/ta-lib_1655668087947/work
