@@ -122,7 +122,7 @@ holidays==0.14.2
 hpack==4.0.0
 html5lib==1.1
 httpcore==0.16.2
-httplib2==0.22.0
+httplib2==0.32.0
 httpx==0.23.1
 huggingface-hub==0.12.1
 hyperframe==6.0.1
