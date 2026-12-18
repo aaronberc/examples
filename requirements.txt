@@ -119,7 +119,7 @@ h11==0.14.0
 h2==4.1.0
 hijri-converter==2.2.4
 holidays==0.14.2
-hpack==4.0.0
+hpack==4.2.0
 html5lib==1.1
 httpcore==0.16.2
 httplib2==0.22.0
