@@ -330,7 +330,7 @@ spacy-loggers==1.0.4
 SPARQLWrapper==2.0.0
 SQLAlchemy==1.4.49
 sqlitedict==2.1.0
-sqlparse==0.4.2
+sqlparse==0.6.1
 squarify==0.4.3
 srsly==2.4.6
 sseclient==0.0.27
